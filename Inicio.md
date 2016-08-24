@@ -1,4 +1,8 @@
-# ¡Bienvenido a la Wiki de FaceJobs!
-Editado y diseñado por Jose Antonio Adriano Muñoz y Gonzalo Lamas Quintero.
 
-**Esperamos que os sea útil y de vuestro agrado.**
+1. PLAN DE PROYECTO
+2. REQUISITOS DE LA APLICACIÓN
+3. DOCUMENTO DE ANÁLISIS
+4. DOCUMENTO DE DISEÑO
+5. DOCUMENTO DE IMPLEMENTACIÓN
+6. DOCUMENTO DE PRUEBAS
+7. DOCUMENTO DE IMPLANTACIÓN
