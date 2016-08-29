@@ -1,1 +1,0 @@
-# Os presentamos el logo de FaceJobs:

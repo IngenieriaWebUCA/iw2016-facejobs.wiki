@@ -1,0 +1,10 @@
+#¿Por qué "FaceJobs"?
+Decidimos titular nuestro proyecto con el nombre de "FaceJobs" por dos motivos: uno, porque llamaba la atención que el nombre de nuestro proyecto se pareciera mucho al de una de las redes sociales más conocidas del mundo. Para nuestra idea de marketing y para la difusión de nuestra aplicación, nos vendrá perfecto para que el lanzamiento de la misma no sea muy dificil. Y por otro lado, le pusimos ese nombre porque una vez que una persona use nuestra aplicación y encuentre trabajo podrá decir que lo ha encontrada "by the face" (por la cara), ya que será nuestro sistema el que le haya buscado las mejores opciones de empleo para su formación y experiencia.
+
+# Logo
+##Os presentamos el logo de FaceJobs:
+AQUÏ IRÁ EL LOGO DE NUESTRO PROYECTO. EXPLICARÉ DETALLES QUE TIENE Y COLORES.
+
+#Origen de la idea
+La idea parte de un proyecto propuesto por don Juan Manuel Dodero y don Iván Ruiz Rube, nuestros profesores de la asignatura Ingeniería Web, impartida en la Escuela Superior de Ingeniería de la Universidad de Cádiz, situada en la localidad de Puerto Real.
+En nuestro caso, este proyecto tiene muchas anécdotas, destacando que tanto mi compañero Jose Antonio Adriano Muñoz, como yo, Gonzalo Lamas Quintero, tuvimos varios problemas para poder realizar este proyecto durante el curso (clases presenciales). Pero, un día a principio de verano, decidimos unirnos sin conocernos de nada para realizar este trabajo y hacer un esfuerzo para poder presentarlo en la convocatoria de exámenes de Septiembre.No ha sido nada fácil, pues no contábamos con tutorías presenciales ni resolución de dudas por correo (cosa que sabíamos y de la cual nos hicimos responsables). Con ganas, fuerza de voluntad, buenos ratos de videollamadas y algun que otro vistazo en internet, hemso afrontado este reto con un resultado del cual nos sentimos orgullosos.
