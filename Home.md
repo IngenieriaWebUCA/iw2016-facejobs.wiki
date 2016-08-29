@@ -2,7 +2,7 @@
 
 ##[Accede a nuestra documentación](https://github.com/IngenieriaWebUCA/iw2016-facejobs/wiki/Documentaci%C3%B3n)
 ##[Accede a nuestro esquema E-R](https://github.com/IngenieriaWebUCA/iw2016-facejobs/wiki/E-R)
-##[Accede a información sobre nuestro proyecto](https://github.com/IngenieriaWebUCA/iw2016-facejobs/wiki/Logo)
+##[Accede a información sobre nuestro proyecto](https://github.com/IngenieriaWebUCA/iw2016-facejobs/wiki/Nuestro-proyecto)
 
 ***
 
