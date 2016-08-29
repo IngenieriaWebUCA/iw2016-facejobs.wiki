@@ -5,6 +5,8 @@
 ##[Accede a información sobre nuestro proyecto](https://github.com/IngenieriaWebUCA/iw2016-facejobs/wiki/Nuestro-proyecto)
 
 ***
+#Instalación
+AQUÍ PONDRÉ LO BÁSICO PARA INSTALAR NUESTRO SISTEMA
 
 #Autoría
 Editado y diseñado por:
