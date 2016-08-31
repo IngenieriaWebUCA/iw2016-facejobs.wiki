@@ -11,7 +11,7 @@ Decidimos titular nuestro proyecto con el nombre de "FaceJobs" por dos motivos: 
 
 # Logo
 ##Os presentamos el logo de FaceJobs:
-AQUÏ IRÁ EL LOGO DE NUESTRO PROYECTO. EXPLICARÉ DETALLES QUE TIENE Y COLORES.
+![nuestro logo facejobs](https://s21.postimg.org/r52nsgk13/banner_graphic.png)
 
 #Origen de la idea
 La idea parte de un proyecto propuesto por don Juan Manuel Dodero y don Iván Ruiz Rube, nuestros profesores de la asignatura Ingeniería Web, impartida en la Escuela Superior de Ingeniería de la Universidad de Cádiz, situada en la localidad de Puerto Real.
