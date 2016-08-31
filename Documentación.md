@@ -1,3 +1,4 @@
+![nuestro logo facejobs](https://s21.postimg.org/r52nsgk13/banner_graphic.png)
 ##Documentación:
 1. [PLAN DE PROYECTO](https://drive.google.com/open?id=0B48u0aUeNteraXVoQmhXalRvV0U)
 2. [REQUISITOS DE LA APLICACIÓN](https://drive.google.com/open?id=0B48u0aUeNterbF8ybzYyNTNhVUE)
