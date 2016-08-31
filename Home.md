@@ -19,7 +19,6 @@ Editado y diseñado por:
 * Gonzalo Lamas Quintero
     * Diseñador de Interfaz de Usuario
     * Pruebas
-    * Administrador de Sistemas
     * Evaluador
 
 **Esperamos que os sea útil y de vuestro agrado.**
